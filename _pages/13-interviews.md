@@ -37,7 +37,7 @@ I reserved a study room in Davis for my interview, which I liked because it assu
 - Have you taken solid state physics?
 - Do you have any questions for me?
 
-(Most of her questions were technical questions about my research presentation, so this isn’t a great representative list.)
+(Most of her questions were technical questions about my research presentation, so this isn’t a great representative list lol)
 
 **questions I asked**
 
